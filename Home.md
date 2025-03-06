@@ -1,3 +1,5 @@
-Welcome to the Sekiro-Speedrun-Wiki wiki!
+Welcome to the Sekiro Speedrun wiki (test)!
 
-This is an early attempt at a Sekiro Wiki targeted at Speedrunners, challenge runners and other players who have a fancy for highly detailed knowledge about Sekiro's mechanics.
+This is a test for how a future fully fledged Sekiro Wiki targeted at advanced players might look like.
+
+The aim is to be extremely detailed, since for speedrunning and challenge running purposes, the small details matter a lot.
