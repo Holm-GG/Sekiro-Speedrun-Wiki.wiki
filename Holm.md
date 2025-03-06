@@ -1,0 +1,1 @@
+Holm (also known as Holm_GG) is a Danish Sekiro speedrunner, challenge runner, no-hit runner, glitch hunter, strat finder, leaderboard moderator, Discord moderator, livestreamer, Youtuber and wiki editor.
