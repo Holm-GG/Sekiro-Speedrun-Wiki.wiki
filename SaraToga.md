@@ -1,0 +1,1 @@
+SaraToga (also known as "Sara_Toga" and "Poincoco") is an American Sekiro speedrunner, glitch hunter and strat finder. They are most known for their NG+7 speedruns and have come up with most strats that are used in those speedrun categories today.
